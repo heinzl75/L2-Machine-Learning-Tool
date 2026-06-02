@@ -1,0 +1,38 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[1] Config.pm:331> INFO - Logfile is 'Methoden_und_Tool_Dokumentation.blg'
+[182] biber-MSWIN64:342> INFO - === 
+[269] Biber.pm:421> INFO - Reading 'Methoden_und_Tool_Dokumentation.bcf'
+[377] Biber.pm:1002> INFO - Found 22 citekeys in bib section 0
+[393] Biber.pm:4487> INFO - Processing section 0
+[403] Biber.pm:4678> INFO - Looking for bibtex file 'references.bib' for section 0
+[729] bibtex.pm:1713> INFO - LaTeX decoding ...
+[738] bibtex.pm:1519> INFO - Found BibTeX data source 'C:/Users/karlheinzkunter/AppData/Local/Programs/MiKTeX/bibtex/bib/feupphdteses/references.bib'
+[745] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[746] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[747] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'de-DE'
+[748] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
+[749] bbl.pm:676> INFO - Writing 'Methoden_und_Tool_Dokumentation.bbl' with encoding 'UTF-8'
+[749] bbl.pm:779> INFO - Output to Methoden_und_Tool_Dokumentation.bbl
+[752] Biber.pm:132> WARN - I didn't find a database entry for 'nelles2001' (section 0)
+[753] Biber.pm:132> WARN - I didn't find a database entry for 'murray1998' (section 0)
+[753] Biber.pm:132> WARN - I didn't find a database entry for 'goodfellow2016' (section 0)
+[754] Biber.pm:132> WARN - I didn't find a database entry for 'vapnik1998' (section 0)
+[755] Biber.pm:132> WARN - I didn't find a database entry for 'rasmussen2006' (section 0)
+[755] Biber.pm:132> WARN - I didn't find a database entry for 'matlab_gpr' (section 0)
+[756] Biber.pm:132> WARN - I didn't find a database entry for 'matlab_svr' (section 0)
+[756] Biber.pm:132> WARN - I didn't find a database entry for 'matlab_neural' (section 0)
+[757] Biber.pm:132> WARN - I didn't find a database entry for 'sklearn_mlp' (section 0)
+[757] Biber.pm:132> WARN - I didn't find a database entry for 'sklearn_svr' (section 0)
+[758] Biber.pm:132> WARN - I didn't find a database entry for 'sklearn_gpr' (section 0)
+[758] Biber.pm:132> WARN - I didn't find a database entry for 'bishop2006' (section 0)
+[759] Biber.pm:132> WARN - I didn't find a database entry for 'hastie2009' (section 0)
+[760] Biber.pm:132> WARN - I didn't find a database entry for 'sklearn_cross_validation' (section 0)
+[760] Biber.pm:132> WARN - I didn't find a database entry for 'matlab_lmnhelp' (section 0)
+[761] Biber.pm:132> WARN - I didn't find a database entry for 'rumelhart1986' (section 0)
+[761] Biber.pm:132> WARN - I didn't find a database entry for 'haykin2009' (section 0)
+[762] Biber.pm:132> WARN - I didn't find a database entry for 'pedregosa2011' (section 0)
+[762] Biber.pm:132> WARN - I didn't find a database entry for 'drucker1997' (section 0)
+[763] Biber.pm:132> WARN - I didn't find a database entry for 'smola2004' (section 0)
+[763] Biber.pm:132> WARN - I didn't find a database entry for 'scholkopf2002' (section 0)
+[764] Biber.pm:132> WARN - I didn't find a database entry for 'matlab_lmn' (section 0)
+[765] Biber.pm:134> INFO - WARNINGS: 22

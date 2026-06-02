@@ -1,0 +1,29 @@
+\babel@toc {ngerman}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces \"{U}bersicht der G\"{u}tekriterien im Vergleich}}{5}{table.caption.5}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Wichtige Hyperparameter von LOLIMOT im L2ML-Fitting-Tool}}{11}{table.caption.6}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces St\"{a}rken und Schw\"{a}chen von LOLIMOT}}{11}{table.caption.8}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Wichtige Hyperparameter von HILOMOT im L2ML-Fitting-Tool}}{15}{table.caption.10}%
+\contentsline {table}{\numberline {5.2}{\ignorespaces St\"{a}rken und Schw\"{a}chen von HILOMOT}}{15}{table.caption.11}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {6.1}{\ignorespaces Aktivierungsfunktionen f\"{u}r MLPs (Auswahl)}}{17}{table.caption.12}%
+\contentsline {table}{\numberline {6.2}{\ignorespaces Wichtige Hyperparameter des MLP im L2ML-Fitting-Tool (\texttt {MLPRegressor})}}{18}{table.caption.14}%
+\contentsline {table}{\numberline {6.3}{\ignorespaces St\"{a}rken und Schw\"{a}chen des MLP}}{19}{table.caption.15}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {7.1}{\ignorespaces Wichtige Hyperparameter der SVR im L2ML-Fitting-Tool}}{22}{table.caption.17}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces St\"{a}rken und Schw\"{a}chen der SVR}}{23}{table.caption.18}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {8.1}{\ignorespaces Wichtige Hyperparameter der GPR im L2ML-Fitting-Tool}}{26}{table.caption.20}%
+\contentsline {table}{\numberline {8.2}{\ignorespaces St\"{a}rken und Schw\"{a}chen der GPR}}{27}{table.caption.21}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {9.1}{\ignorespaces Zusammenfassung der Kernparameter aller Methoden im L2ML-Fitting-Tool}}{29}{table.caption.23}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {10.1}{\ignorespaces Qualitative Einordnung der f\"{u}nf Methoden nach Hauptcharakteristika}}{33}{table.caption.28}%
+\contentsline {table}{\numberline {10.2}{\ignorespaces Ausf\"{u}hrlicher Vergleich nach St\"{a}rken und Schw\"{a}chen}}{35}{table.10.2}%
+\contentsline {table}{\numberline {10.3}{\ignorespaces Ungef\"{a}hre Rechenkomplexit\"{a}t der f\"{u}nf Methoden}}{35}{table.caption.30}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }

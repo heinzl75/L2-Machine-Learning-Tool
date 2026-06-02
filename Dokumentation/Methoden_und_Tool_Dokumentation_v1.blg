@@ -1,0 +1,20 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'Methoden_und_Tool_Dokumentation_v1.blg'
+[101] biber-MSWIN64:342> INFO - === 
+[163] Biber.pm:421> INFO - Reading 'Methoden_und_Tool_Dokumentation_v1.bcf'
+[257] Biber.pm:1002> INFO - Found 17 citekeys in bib section 0
+[273] Biber.pm:4487> INFO - Processing section 0
+[283] Biber.pm:4678> INFO - Looking for bibtex file 'references.bib' for section 0
+[363] bibtex.pm:1713> INFO - LaTeX decoding ...
+[380] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[505] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[506] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[507] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'de-DE'
+[507] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
+[522] bbl.pm:676> INFO - Writing 'Methoden_und_Tool_Dokumentation_v1.bbl' with encoding 'UTF-8'
+[551] bbl.pm:779> INFO - Output to Methoden_und_Tool_Dokumentation_v1.bbl
+[554] Biber.pm:132> WARN - ISBN '978-3-540-67369-6' in entry 'nelles2001' is invalid - run biber with '--validate_datamodel' for details.
+[555] Biber.pm:132> WARN - ISBN '978-0-7484-0595-7' in entry 'murray1998' is invalid - run biber with '--validate_datamodel' for details.
+[556] Biber.pm:132> WARN - BibTeX subsystem: C:\Users\KARLHE~1\AppData\Local\Temp\biber_tmp__sPz\33e59b5ca9ec342068223d604c3f8d55_4496.utf8, line 146, warning: 5 characters of junk seen at toplevel
+[557] Biber.pm:132> WARN - BibTeX subsystem: C:\Users\KARLHE~1\AppData\Local\Temp\biber_tmp__sPz\33e59b5ca9ec342068223d604c3f8d55_4496.utf8, line 188, warning: 1 characters of junk seen at toplevel
+[558] Biber.pm:134> INFO - WARNINGS: 4
